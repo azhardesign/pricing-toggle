@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pricing Component</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<section class="pricing">
+
+  <div class="container">
+
+    <!-- Heading -->
+    <h2 class="pricing-title">Our Pricing</h2>
+
+
+    <!-- Toggle -->
+    <div class="toggle-wrapper">
+
+      <span class="toggle-label">Monthly</span>
+
+      <label class="switch">
+        <input type="checkbox" id="pricingToggle" />
+        <span class="slider"></span>
+      </label>
+
+      <span class="toggle-label">
+        Yearly
+        <span class="discount">Save 20%</span>
+      </span>
+
+    </div>
+
+
+    <!-- Pricing Cards -->
+    <div class="pricing-grid">
+
+      <!-- Basic -->
+      <div class="card">
+
+        <h3 class="plan-name">Basic</h3>
+
+        <div class="price">
+
+          <span
+            class="amount"
+            data-monthly="12"
+            data-yearly="10"
+          >
+            $12
+          </span>
+
+          <span class="duration">/ month</span>
+
+        </div>
+
+        <ul class="features">
+          <li>1 project</li>
+          <li>Basic analytics</li>
+          <li>Email support</li>
+        </ul>
+
+        <button class="btn">Get Started</button>
+
+      </div>
+
+
+      <!-- Pro (Highlighted) -->
+      <div class="card featured">
+
+        <span class="badge">Most Popular</span>
+
+        <h3 class="plan-name">Pro</h3>
+
+        <div class="price">
+
+          <span
+            class="amount"
+            data-monthly="24"
+            data-yearly="20"
+          >
+            $24
+          </span>
+
+          <span class="duration">/ month</span>
+
+        </div>
+
+        <ul class="features">
+          <li>Unlimited projects</li>
+          <li>Advanced analytics</li>
+          <li>Priority support</li>
+        </ul>
+
+        <button class="btn primary">Get Started</button>
+
+      </div>
+
+
+      <!-- Team -->
+      <div class="card">
+
+        <h3 class="plan-name">Team</h3>
+
+        <div class="price">
+
+          <span
+            class="amount"
+            data-monthly="48"
+            data-yearly="40"
+          >
+            $48
+          </span>
+
+          <span class="duration">/ month</span>
+
+        </div>
+
+        <ul class="features">
+          <li>Team collaboration</li>
+          <li>Shared dashboards</li>
+          <li>Dedicated support</li>
+        </ul>
+
+        <button class="btn">Get Started</button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
